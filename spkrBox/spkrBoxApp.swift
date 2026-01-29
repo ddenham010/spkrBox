@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct spkrBoxApp: App {
+    @StateObject var rewardVM = RewardViewModel()
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(rewardVM)
         }
     }
 }
